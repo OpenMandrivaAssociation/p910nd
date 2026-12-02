@@ -1,10 +1,10 @@
 Summary:	Tiny non-spooling printer daemon
 Name:		p910nd
 Version:	0.93
-Release:	2
+Release:	3
 License:	GPL
 Group:		System/Servers
-URL:		https://etherboot.sourceforge.net/p910nd
+URL:		https://github.com/kenyapcomau/p910nd
 Source0:	http://etherboot.sourceforge.net/p910nd/%{name}-%{version}.tar.bz2
 Source1:	%{name}.init
 Requires(pre,post):		rpm-helper
